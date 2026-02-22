@@ -1,0 +1,48 @@
+name: mi_marea
+description: "Aplicación de mareas y meteorología."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  google_nav_bar: ^5.0.6
+  fl_chart: ^0.66.0
+  http: ^1.1.0
+  geolocator: ^10.1.0
+  google_maps_flutter: ^2.5.3
+  shared_preferences: ^2.5.4
+  flutter_map: ^8.2.2
+  latlong2: ^0.9.1
+  url_launcher: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.3.6
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+
+# Estas secciones DEBEN estar así, con los nombres pegados a la izquierda 
+# y sus contenidos con 2 espacios de sangría.
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icono.png"
+  min_sdk_android: 21
+
+flutter_native_splash:
+  color: "#001F3F"
+  image: "assets/icono.png"
+  android: true
+  android_gravity: center
